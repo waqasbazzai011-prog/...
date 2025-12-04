@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CryptoHub - Your Trusted Cryptocurrency Trading Platform",
-  description: "Trade cryptocurrencies with confidence. Access real-time prices, market data, and trading insights for Bitcoin, Ethereum, and thousands of other digital assets.",
+  title: "SoleStyle - Premium Footwear Collection",
+  description: "Discover the perfect pair from our curated collection of premium shoes. From sneakers to formal wear, find your style with SoleStyle.",
 };
 
 export default function RootLayout({
